@@ -1,4 +1,4 @@
-# Testing 
+# Jest 
 ## Simple Assertions
 A basic assertion is made of 2 parts: `expect` and a matcher
 ```javascript
