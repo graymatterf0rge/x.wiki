@@ -35,3 +35,9 @@ test('adds 1 + 2 to equal 3', () => {
 * toThrow
 
 ## Mocks
+
+# Testing-Library
+
+# Playwright
+
+# A11y (Accessibility)
